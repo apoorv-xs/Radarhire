@@ -1,0 +1,41 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Editors
+.vscode/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+.env.*
+
+# Backend runtime
+backend/uploads/
+backend/logs/
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+.cache/
+*.log
+
+# Misc
+coverage/
+*.coverage
+pytest_cache/
+
+# IDEs
+.idea/
+*.iml
+
+# Lockfiles to keep (don’t ignore)
+!Frontend/bun.lockb
+!Frontend/package-lock.json
