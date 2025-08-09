@@ -1,0 +1,264 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RadarHire AI Design System - Teal, White, Dark Gray Palette */
+
+@layer base {
+  :root {
+    /* Core Background Colors */
+    --background: 0 0% 100%;
+    --foreground: 220 13% 18%;
+
+    /* Card and Surface Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+
+    /* Popover Colors */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 18%;
+
+    /* Primary Teal Theme */
+    --primary: 180 94% 36%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 180 94% 45%;
+    --primary-dark: 180 94% 28%;
+
+    /* Secondary Dark Gray Theme */
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 220 13% 25%;
+
+    /* Muted Colors */
+    --muted: 220 13% 95%;
+    --muted-foreground: 220 13% 46%;
+
+    /* Accent Colors */
+    --accent: 180 94% 96%;
+    --accent-foreground: 180 94% 36%;
+
+    /* Success and Warning Colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 48 96% 53%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Destructive Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border and Input Colors */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 180 94% 36%;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    /* Custom Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-light)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--muted)) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 6px -1px hsl(var(--primary) / 0.1);
+    --shadow-medium: 0 10px 15px -3px hsl(var(--primary) / 0.1);
+    --shadow-large: 0 20px 25px -5px hsl(var(--primary) / 0.1);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Core Background Colors */
+    --background: 220 13% 9%;
+    --foreground: 0 0% 98%;
+
+    /* Card and Surface Colors */
+    --card: 220 13% 12%;
+    --card-foreground: 0 0% 98%;
+
+    /* Popover Colors */
+    --popover: 220 13% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary Teal Theme */
+    --primary: 180 94% 45%;
+    --primary-foreground: 220 13% 9%;
+    --primary-light: 180 94% 55%;
+    --primary-dark: 180 94% 35%;
+
+    /* Secondary Dark Gray Theme */
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-light: 220 13% 22%;
+
+    /* Muted Colors */
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 13% 65%;
+
+    /* Accent Colors */
+    --accent: 220 13% 15%;
+    --accent-foreground: 180 94% 45%;
+
+    /* Success and Warning Colors */
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 48 96% 63%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Destructive Colors */
+    --destructive: 0 84% 70%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border and Input Colors */
+    --border: 220 13% 22%;
+    --input: 220 13% 22%;
+    --ring: 180 94% 45%;
+
+    /* Sidebar Colors */
+    --sidebar-background: 220 13% 9%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 180 94% 45%;
+    --sidebar-primary-foreground: 220 13% 9%;
+    --sidebar-accent: 220 13% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 220 13% 22%;
+    --sidebar-ring: 180 94% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-large {
+    box-shadow: var(--shadow-large);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-fast {
+    transition: var(--transition-fast);
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 transition-smooth;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary/90 transition-smooth;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-smooth;
+  }
+
+  .card-hover {
+    @apply hover:shadow-medium transition-smooth;
+  }
+
+  .match-score-high {
+    @apply bg-success text-success-foreground;
+  }
+
+  .match-score-medium {
+    @apply bg-warning text-warning-foreground;
+  }
+
+  .match-score-low {
+    @apply bg-destructive text-destructive-foreground;
+  }
+
+  /* Hero Section Animations */
+  .hero-pulse {
+    animation: hero-pulse 3s ease-in-out infinite;
+  }
+
+  .floating-bubble {
+    animation: float-bubble 4s ease-in-out infinite;
+  }
+
+  .floating-bubble-delayed {
+    animation: float-bubble 4s ease-in-out infinite;
+    animation-delay: 1s;
+  }
+
+  .floating-bubble-slow {
+    animation: float-bubble 6s ease-in-out infinite;
+    animation-delay: 2s;
+  }
+
+  @keyframes hero-pulse {
+    0%, 100% {
+      transform: scale(1);
+      filter: brightness(1);
+    }
+    50% {
+      transform: scale(1.02);
+      filter: brightness(1.05);
+    }
+  }
+
+  @keyframes float-bubble {
+    0%, 100% {
+      transform: translateY(0px) scale(1);
+      opacity: 0.7;
+    }
+    25% {
+      transform: translateY(-10px) scale(1.05);
+      opacity: 0.9;
+    }
+    50% {
+      transform: translateY(-5px) scale(1.1);
+      opacity: 1;
+    }
+    75% {
+      transform: translateY(-15px) scale(1.05);
+      opacity: 0.9;
+    }
+  }
+}
